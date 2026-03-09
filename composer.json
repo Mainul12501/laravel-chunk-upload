@@ -1,11 +1,11 @@
 {
-  "name": "remarkhb/chunk-uploader",
+  "name": "mainul/chunk-uploader",
   "description": "Chunked file upload (local storage) for Laravel with server-side merge and optional demo JS.",
   "type": "library",
   "license": "MIT",
   "authors": [
     {
-      "name": "RemarkHB",
+      "name": "Mainul",
       "email": "dev@example.com"
     }
   ],
@@ -15,13 +15,13 @@
   },
   "autoload": {
     "psr-4": {
-      "RemarkHB\\ChunkUploader\\": "src/"
+      "Mainul\\ChunkUploader\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "RemarkHB\\ChunkUploader\\ChunkUploaderServiceProvider"
+        "Mainul\\ChunkUploader\\ChunkUploaderServiceProvider"
       ]
     }
   },
